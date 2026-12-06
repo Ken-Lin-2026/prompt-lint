@@ -1,0 +1,6 @@
+You are writing a short reply.
+Task: Answer the question in 3 bullets.
+Rules:
+- One sentence per bullet
+- Return only the bullets
+Question: [paste]
