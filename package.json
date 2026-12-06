@@ -1,0 +1,35 @@
+{
+  "name": "prompt-lint",
+  "version": "1.0.0",
+  "description": "Rule-based prompt checker. Flags a missing role, a missing output format, and very short or very long prompts. No model calls.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "prompt-lint": "bin/prompt-lint.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node bin/prompt-lint.js examples/weak.txt"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "prompt-engineering",
+    "llm",
+    "cli",
+    "linter",
+    "local-llm"
+  ],
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ]
+}
